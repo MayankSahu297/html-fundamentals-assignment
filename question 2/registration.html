@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Registration Form</title>
+</head>
+<body>
+
+    <header>
+        <h1>Course Registration</h1>
+        <p>Fill out the form below to register for our courses.</p>
+    </header>
+
+    <main>
+        <form action="/submit-registration" method="POST">
+            <fieldset>
+                <legend>Personal Information</legend>
+                <div>
+                    <label for="fullName">Full Name:</label>
+                    <input type="text" id="fullName" name="fullName" placeholder="John Doe" required>
+                </div>
+                <br>
+                <div>
+                    <label for="email">Email Address:</label>
+                    <input type="email" id="email" name="email" placeholder="john.doe@example.com" required>
+                </div>
+                <br>
+                <div>
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone" placeholder="123-456-7890">
+                </div>
+                <br>
+                <div>
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob">
+                </div>
+                <br>
+                <div>
+                    <label for="profilePic">Profile Picture:</label>
+                    <input type="file" id="profilePic" name="profilePic" accept="image/*">
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Academic Background</legend>
+                <div>
+                    <label for="educationLevel">Current Education Level:</label>
+                    <select id="educationLevel" name="educationLevel">
+                        <option value="highschool">High School</option>
+                        <option value="bachelors">Bachelor's</option>
+                        <option value="masters">Master's</option>
+                        <option value="phd">PhD</option>
+                    </select>
+                </div>
+                <br>
+                <div>
+                    <label for="fieldOfStudy">Field of Study:</label>
+                    <input type="text" id="fieldOfStudy" name="fieldOfStudy" placeholder="e.g., Computer Science">
+                </div>
+                <br>
+                <div>
+                    <label for="progExperience">Years of Programming Experience:</label>
+                    <input type="number" id="progExperience" name="progExperience" min="0" max="20" value="0">
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Course Preferences</legend>
+                <div>
+                    <p>Preferred Learning Mode:</p>
+                    <input type="radio" id="online" name="learningMode" value="online" checked>
+                    <label for="online">Online</label><br>
+                    <input type="radio" id="offline" name="learningMode" value="offline">
+                    <label for="offline">Offline</label><br>
+                    <input type="radio" id="hybrid" name="learningMode" value="hybrid">
+                    <label for="hybrid">Hybrid</label>
+                </div>
+                <br>
+                <div>
+                    <p>Course Categories of Interest:</p>
+                    <input type="checkbox" id="webDev" name="categories" value="web">
+                    <label for="webDev">Web Development</label><br>
+                    <input type="checkbox" id="mobileDev" name="categories" value="mobile">
+                    <label for="mobileDev">Mobile App Development</label><br>
+                    <input type="checkbox" id="dataScience" name="categories" value="data">
+                    <label for="dataScience">Data Science</label><br>
+                    <input type="checkbox" id="aiMl" name="categories" value="ai_ml">
+                    <label for="aiMl">AI/ML</label><br>
+                    <input type="checkbox" id="devops" name="categories" value="devops">
+                    <label for="devops">DevOps</label>
+                </div>
+                 <br>
+                <div>
+                    <p>Preferred Schedule:</p>
+                    <input type="radio" id="weekdays" name="schedule" value="weekdays">
+                    <label for="weekdays">Weekdays</label><br>
+                    <input type="radio" id="weekends" name="schedule" value="weekends">
+                    <label for="weekends">Weekends</label><br>
+                     <input type="radio" id="flexible" name="schedule" value="flexible">
+                    <label for="flexible">Flexible</label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Additional Information</legend>
+                <div>
+                    <label for="experienceLevel">Programming Experience Level (1=Beginner, 10=Expert):</label>
+                    <input type="range" id="experienceLevel" name="experienceLevel" min="1" max="10" value="5">
+                </div>
+                <br>
+                <div>
+                    <label for="comments">Special Requirements or Comments:</label><br>
+                    <textarea id="comments" name="comments" rows="4" cols="50" placeholder="Any special requests..."></textarea>
+                </div>
+                <br>
+                <div>
+                    <p>Preferred Contact Method:</p>
+                    <input type="radio" id="contactEmail" name="contactMethod" value="email" checked>
+                    <label for="contactEmail">Email</label><br>
+                    <input type="radio" id="contactPhone" name="contactMethod" value="phone">
+                    <label for="contactPhone">Phone</label><br>
+                    <input type="radio" id="contactSms" name="contactMethod" value="sms">
+                    <label for="contactSms">SMS</label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Terms and Conditions</legend>
+                <div>
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I agree to the Terms and Conditions</label>
+                </div>
+                <br>
+                <div>
+                    <input type="checkbox" id="newsletter" name="newsletter" checked>
+                    <label for="newsletter">I want to receive newsletters and updates</label>
+                </div>
+            </fieldset>
+            
+            <br>
+            <button type="submit">Submit Registration</button>
+            <button type="reset">Reset Form</button>
+        </form>
+    </main>
+
+</body>
+</html>

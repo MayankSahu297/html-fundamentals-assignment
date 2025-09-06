@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management Dashboard</title>
+</head>
+<body>
+    <header>
+        <h1>Student Management Dashboard</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Student Data</h2>
+            <table border="1">
+                <caption>Computer Science Students - Batch 2024</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Student ID</th>
+                        <th scope="col">Student Name</th>
+                        <th scope="colgroup" colspan="2">Course Details</th>
+                        <th scope="colgroup" colspan="2">Contact Information</th>
+                        <th scope="col">Semester</th>
+                        <th scope="col">GPA</th>
+                        <th scope="col">Status</th>
+                    </tr>
+                    <tr>
+                        <!-- Sub-headers for spanned columns -->
+                        <th></th>
+                        <th></th>
+                        <th scope="col">Course Name</th>
+                        <th scope="col">Credits</th>
+                        <th scope="col">Email</th>
+                        <th scope="col">Phone</th>
+                        <th></th>
+                        <th></th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>CS101</td>
+                        <td>Alice Johnson</td>
+                        <td>Intro to Python</td>
+                        <td>3</td>
+                        <td>alice.j@example.edu</td>
+                        <td>111-222-3333</td>
+                        <td>3</td>
+                        <td>3.8</td>
+                        <td>Active</td>
+                    </tr>
+                    <tr>
+                        <td rowspan="2">CS102</td>
+                        <td rowspan="2">Bob Williams</td>
+                        <td>Data Structures</td>
+                        <td>4</td>
+                        <td rowspan="2">bob.w@example.edu</td>
+                        <td rowspan="2">222-333-4444</td>
+                        <td rowspan="2">4</td>
+                        <td rowspan="2">3.5</td>
+                        <td rowspan="2">Active</td>
+                    </tr>
+                     <tr>
+                        <td>Algorithms</td>
+                        <td>4</td>
+                    </tr>
+                    <tr>
+                        <td>CS103</td>
+                        <td>Charlie Brown</td>
+                        <td>Web Development</td>
+                        <td>3</td>
+                        <td>charlie.b@example.edu</td>
+                        <td>333-444-5555</td>
+                        <td>3</td>
+                        <td>3.2</td>
+                        <td>Inactive</td>
+                    </tr>
+                    <tr>
+                        <td>CS104</td>
+                        <td>Diana Miller</td>
+                        <td>Database Systems</td>
+                        <td>4</td>
+                        <td>diana.m@example.edu</td>
+                        <td>444-555-6666</td>
+                        <td>5</td>
+                        <td>3.9</td>
+                        <td>Active</td>
+                    </tr>
+                     <tr>
+                        <td rowspan="2">CS105</td>
+                        <td rowspan="2">Eve Davis</td>
+                        <td>Operating Systems</td>
+                        <td>4</td>
+                        <td rowspan="2">eve.d@example.edu</td>
+                        <td rowspan="2">555-666-7777</td>
+                        <td rowspan="2">5</td>
+                        <td rowspan="2">3.6</td>
+                        <td rowspan="2">Active</td>
+                    </tr>
+                     <tr>
+                        <td>Computer Networks</td>
+                        <td>3</td>
+                    </tr>
+                    <tr>
+                        <td>CS106</td>
+                        <td>Frank White</td>
+                        <td>Software Engineering</td>
+                        <td>3</td>
+                        <td>frank.w@example.edu</td>
+                        <td>666-777-8888</td>
+                        <td>6</td>
+                        <td>3.7</td>
+                        <td>Active</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <th scope="row" colspan="2">Summary</th>
+                        <td colspan="7"></td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">Total Students:</td>
+                        <td colspan="7">6</td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">Average GPA:</td>
+                        <td colspan="7">3.62</td>
+                    </tr>
+                    <tr>
+                        <td colspan="2">Active / Inactive:</td>
+                        <td colspan="7">5 / 1</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+        <aside>
+            <h3>Dashboard Summary</h3>
+            <p>This table provides a comprehensive overview of the students enrolled in the Computer Science program for the 2024 batch. It includes academic performance, contact details, and current status.</p>
+        </aside>
+    </main>
+    <footer>
+        <p>&copy; 2025 University Dashboard</p>
+    </footer>
+</body>
+</html>
